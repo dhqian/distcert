@@ -1,0 +1,170 @@
+group,code,family,n,k,d_ref,source
+A,hcc_17_n720_k184,hyperbolic color,720,184,8,Webster et al.
+A,LS-P31-2X5,lifted product,899,279,8,QEDist
+A,HGP_2866_256_8,hypergraph product,2866,256,8,DistQLDPC
+A,hcc_16_n672_k172,hyperbolic color,672,172,10,Webster et al.
+A,hcc_18_n720_k180,hyperbolic color,720,180,10,Webster et al.
+A,937_25_10,hypergraph product,937,25,10,qldpc-challenge
+A,848_8_11_b,topological,848,8,11,qldpc-challenge
+A,GB_144_12_12,generalized bicycle,144,12,12,DistQLDPC
+A,dtc_w11_537_14_12,tile (directional),537,14,12,tropidist
+A,hcc_19_n816_k204,hyperbolic color,816,204,12,Webster et al.
+A,126_16_14,generalized bicycle,126,16,14,qldpc-challenge
+A,Mitten-300,lifted product (non-Abelian),300,60,14,QEDist
+A,320_64_14,balanced product,320,64,14,qldpc-challenge
+A,code_w8bb_144_6,bivariate bicycle (weight 8),144,6,15,tropidist
+A,TN_250_10_15,quantum Tanner,250,10,15,DistQLDPC
+A,350_71_15,check-deletion,350,71,15,qldpc-challenge
+A,code_kasai_372,pair-partition,372,130,16,tropidist
+A,NM-P15,lifted product,375,19,16,QEDist
+A,Hong-390,lifted product (non-Abelian),390,78,16,QEDist
+A,Mitten-500,lifted product (non-Abelian),500,100,16,QEDist
+A,TT648-k6,trivariate tricycle,648,6,16,QEDist
+A,TT840-k9,trivariate tricycle,840,9,16,QEDist
+A,KO-GHP882,lifted product,882,48,16,QEDist
+A,LP118-1020,lifted product,1020,136,16,QEDist
+A,TT1029-k18,trivariate tricycle,1029,18,16,QEDist
+A,Pradhan-printed-1054,lifted product,1054,140,16,QEDist
+A,Cain-2610,lifted product,2610,744,16,QEDist
+A,LS-R75-3X7,lifted product,4350,1224,16,QEDist
+A,LS-R81-3X7,lifted product,4698,1320,16,QEDist
+A,LS-M45-4X10,lifted product,5220,1674,16,QEDist
+B,qt_180_2_17,quantum Tanner,180,2,17,"DistQLDPC, Webster et al."
+B,tbga_n254_k30,two-block group algebra,254,30,17,this work
+B,156_8_18,two-block group algebra (non-Abelian),156,8,18,qldpc-challenge
+B,qt_216_4_18,quantum Tanner,216,4,18,"DistQLDPC, Webster et al."
+B,240_16_18,two-block group algebra (non-Abelian),240,16,18,qldpc-challenge
+B,288_16_18,lifted product,288,16,18,qldpc-challenge
+B,code_mm_324,multivariate multicycle,324,12,18,tropidist
+B,BB_340_16_18,bivariate bicycle,340,16,18,DistQLDPC
+B,tbga_n360_k28,two-block group algebra,360,28,18,this work
+B,tbga_n368_k18,two-block group algebra,368,18,18,this work
+B,372_44_18,lifted product,372,44,18,qldpc-challenge
+B,PP-372,pair-partition,372,130,18,QEDist
+B,RA-4-13N,radial,416,18,18,QEDist
+B,LP04-425,lifted product,425,29,18,QEDist
+B,NM-P17,lifted product,425,21,18,QEDist
+B,code_kasai_444,pair-partition,444,154,18,tropidist
+B,525_105_18,balanced product,525,105,18,qldpc-challenge
+B,Mitten-540,lifted product (non-Abelian),540,108,18,QEDist
+B,Hong-550,lifted product (non-Abelian),550,110,18,QEDist
+B,PP-584,pair-partition,584,150,18,QEDist
+B,SCE-R1E01,lifted product,1428,186,18,QEDist
+B,LS-H33-3X9,lifted product,2970,1188,18,QEDist
+B,tbga_n378_k32,two-block group algebra,378,32,19,this work
+B,492_18_19,tile,492,18,19,qldpc-challenge
+B,PP-170,pair-partition,170,8,20,QEDist
+B,BB_294_10_20,bivariate bicycle,294,10,20,DistQLDPC
+B,Radial-352,radial,352,18,20,QEDist
+B,Roffe-416,lifted product,416,18,20,QEDist
+B,LP04-475,lifted product,475,31,20,QEDist
+B,code_kasai_492,pair-partition,492,170,20,tropidist
+B,512_8_20,bivariate bicycle,512,8,20,qldpc-challenge
+B,AMC_522_6_20,Abelian multicycle,522,6,20,DistQLDPC
+B,NM-P24,lifted product,600,32,20,QEDist
+B,RDV600-2,lifted product,600,36,20,QEDist
+B,Hong-625,lifted product (non-Abelian),625,125,20,QEDist
+B,Mitten-630,lifted product (non-Abelian),630,126,20,QEDist
+B,856_218_20,unclassified,856,218,20,qldpc-challenge
+B,KO-925,lifted product,925,49,20,QEDist
+B,Tanner-1054,lifted product,1054,140,20,"DistQLDPC, QEDist, Webster et al."
+B,PP-1112,pair-partition,1112,282,20,QEDist
+B,lp-f2-1122-148-20-partial,lifted product,1122,148,20,QEDist
+B,WG-AJ58,lifted product,1972,248,20,"QEDist, Webster et al."
+B,WG-AJ60,lifted product,2040,256,20,"QEDist, Webster et al."
+B,Cain-4350,lifted product,4350,1224,20,QEDist
+C,qt_252_2_21,quantum Tanner,252,2,21,"DistQLDPC, Webster et al."
+C,336_20_21,two-block group algebra (coset),336,20,21,qldpc-challenge
+C,Sabo-1150,lifted product,1150,50,21,QEDist
+C,RA-4-17N,radial,544,18,22,QEDist
+C,616_56_22,distance-amplified,616,56,22,qldpc-challenge
+C,Mitten-780,lifted product (non-Abelian),780,156,22,QEDist
+C,904_230_22,pair-partition,904,230,22,qldpc-challenge
+C,928_238_22,pair-partition,928,238,22,qldpc-challenge
+C,lp-f4-1088-128-22-w10-f22,lifted product (GF(4)),1088,128,22,QEDist
+C,WG-AJ52,lifted product,1768,224,22,"DistQLDPC, QEDist, Webster et al."
+C,WG-AJ67,lifted product,2278,284,22,"QEDist, Webster et al."
+C,WG-AJ80,lifted product,2720,336,22,"QEDist, Webster et al."
+C,Cain-5278,lifted product,5278,1480,22,QEDist
+C,color_cc_d23,color (6.6.6),397,1,23,tropidist
+C,qt_288_2_24,quantum Tanner,288,2,24,"DistQLDPC, Webster et al."
+C,320_16_24,bivariate bicycle,320,16,24,qldpc-challenge
+C,BB360,bivariate bicycle,360,12,24,"QEDist, Webster et al., tropidist"
+C,qt_360_4_24,quantum Tanner,360,4,24,"DistQLDPC, Webster et al."
+C,576_28_24,quantum Tanner,576,28,24,qldpc-challenge
+C,bb_n576_k8,bivariate bicycle,576,8,24,Webster et al.
+C,708_24_24,distance-amplified,708,24,24,qldpc-challenge
+C,720_24_24,distance-amplified,720,24,24,qldpc-challenge
+C,721_18_24,tile,721,18,24,qldpc-challenge
+C,Pradhan-printed-775,lifted product,775,43,24,QEDist
+C,Sabo-775,lifted product,775,43,24,QEDist
+C,PK-B1-882,lifted product,882,24,24,QEDist
+C,Mitten-975,lifted product (non-Abelian),975,195,24,QEDist
+C,HGP_1105_1_24,hypergraph product,1105,1,24,DistQLDPC
+C,Xu-1428,lifted product,1428,184,24,"DistQLDPC, QEDist, Webster et al."
+C,PP-1784,pair-partition,1784,450,24,QEDist
+C,WG-AJ61,lifted product,2074,260,24,"QEDist, Webster et al."
+C,KO-2075,lifted product,2075,95,24,QEDist
+C,KO-2210,lifted product,2210,276,24,QEDist
+C,WG-AJ73,lifted product,2482,308,24,"QEDist, Webster et al."
+C,WG-AJ85,lifted product,2890,356,24,"QEDist, Webster et al."
+C,WG-AJ95,lifted product,3230,396,24,"QEDist, Webster et al."
+C,KO-4075,lifted product,4075,175,24,QEDist
+C,KO-4114,lifted product,4114,500,24,QEDist
+D,LS-H41-3X8,lifted product,2993,1025,24,QEDist
+D,qt_324_4_25,quantum Tanner,324,4,25,"DistQLDPC, Webster et al."
+D,LS-P75-3X7,lifted product,4350,1200,25,QEDist
+D,qt_396_4_26,quantum Tanner,396,4,26,"DistQLDPC, Webster et al."
+D,RA-4-23N,radial,736,18,26,QEDist
+D,LS-R21-4X5,lifted product,861,45,26,QEDist
+D,NM-P41,lifted product,1025,45,26,QEDist
+D,tbga_n378_k34,two-block group algebra,378,34,27,this work
+D,378_18_27,lifted product,378,18,27,qldpc-challenge
+D,color_cc_d27,color (6.6.6),547,1,27,tropidist
+D,tbga_n378_k40,two-block group algebra,378,40,28,this work
+D,qt_648_14_50,quantum Tanner,648,14,28,"DistQLDPC, Webster et al."
+D,948_24_28,distance-amplified,948,24,28,qldpc-challenge
+D,qt_432_8_33,quantum Tanner,432,8,29,"DistQLDPC, Webster et al."
+D,qt_468_4_31,quantum Tanner,468,4,29,"DistQLDPC, Webster et al."
+D,qt_684_2_29,quantum Tanner,684,2,29,"DistQLDPC, Webster et al."
+D,841_1_29,topological,841,1,29,qldpc-challenge
+D,882_18_29,tile,882,18,29,qldpc-challenge
+D,476_6_30,bivariate bicycle,476,6,30,qldpc-challenge
+D,qt_496_2_32,quantum Tanner,496,2,30,"DistQLDPC, Webster et al."
+D,660_8_30,lifted product,660,8,30,qldpc-challenge
+D,899_18_30,tile,899,18,30,qldpc-challenge
+D,900_2_30,topological,900,2,30,qldpc-challenge
+D,color_cc_d31,color (6.6.6),721,1,31,tropidist
+D,bb_n648_k4,bivariate bicycle,648,4,32,Webster et al.
+D,qt_648_10_71,quantum Tanner,648,10,32,"DistQLDPC, Webster et al."
+D,672_20_32,two-block group algebra (coset),672,20,32,qldpc-challenge
+E,qt_504_2_45,quantum Tanner,504,2,34,"DistQLDPC, Webster et al."
+E,qt_540_4_40,quantum Tanner,540,4,34,"DistQLDPC, Webster et al."
+E,BB756,bivariate bicycle,756,16,34,"QEDist, Webster et al."
+E,NM-P83,lifted product,2075,87,34,QEDist
+E,LS-P35-3X4,lifted product,875,35,35,QEDist
+E,bb_n1152_k4,bivariate bicycle,1152,4,36,Webster et al.
+E,bb_n1296_k4,bivariate bicycle,1296,4,36,Webster et al.
+E,bb_n2592_k8,bivariate bicycle,2592,8,36,Webster et al.
+E,qt_576_2_57,quantum Tanner,576,2,37,"DistQLDPC, Webster et al."
+E,COLOR_1027_1_33to37,color (6.6.6),1027,1,37,DistQLDPC
+E,qt_612_2_52,quantum Tanner,612,2,40,"DistQLDPC, Webster et al."
+E,bb_n864_k4,bivariate bicycle,864,4,40,"DistQLDPC, Webster et al."
+E,PK-B3-1270,lifted product,1270,28,42,QEDist
+E,360_8_43,bivariate bicycle,360,8,43,qldpc-challenge
+E,LS-M45-5X9,lifted product,4770,784,46,QEDist
+E,544_16_48,two-block group algebra (non-Abelian),544,16,48,qldpc-challenge
+E,bb_n1080_k4,bivariate bicycle,1080,4,48,"DistQLDPC, Webster et al."
+E,bb_n2016_k8,bivariate bicycle,2016,8,48,Webster et al.
+E,bb_n2520_k8,bivariate bicycle,2520,8,50,Webster et al.
+E,461_10_61,generalized bicycle,461,10,58,qldpc-challenge
+E,bb_n3024_k4,bivariate bicycle,3024,4,58,Webster et al.
+E,LS-P91-3X7,lifted product,5278,1456,58,QEDist
+E,bb_n1728_k4,bivariate bicycle,1728,4,60,Webster et al.
+E,COLOR_2791_1_30to61,color (6.6.6),2791,1,61,DistQLDPC
+E,bb_n2160_k8,bivariate bicycle,2160,8,62,Webster et al.
+E,674_128_77,generalized bicycle,674,128,77,qldpc-challenge
+E,682_2_99,generalized bicycle,682,2,79,qldpc-challenge
+E,concat_steane_L4,concatenated Steane,2401,1,81,tropidist
+E,674_86_88,generalized bicycle,674,86,84,qldpc-challenge
+E,662_60_92_b,generalized bicycle,662,60,90,qldpc-challenge

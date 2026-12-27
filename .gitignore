@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+build/
+dist/
+*.egg-info/
+.venv/
+.numba_cache/
+.pytest_cache/
+.ruff_cache/
+benchmark/figures/
